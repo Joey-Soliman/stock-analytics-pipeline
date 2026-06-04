@@ -13,7 +13,7 @@ TICKERS = [
 PERIOD = "1y"
 OUTPUT_PATH = "data/raw/stocks.csv"
 
-# Extract data
+
 def extract_stock_data():
     """
     Download historical stock data from Yahoo Finance
@@ -48,7 +48,7 @@ def extract_stock_data():
     stocks = stocks.reset_index()
     stocks.to_csv(OUTPUT_PATH, index=False)
 
-    print(stocks.head())
+    print(f"Saved {len(stocks)} rows to {OUTPUT_PATH}")
 
 
 if __name__ == "__main__":

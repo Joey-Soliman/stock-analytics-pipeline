@@ -2,7 +2,7 @@ import pandas as pd
 
 
 INPUT_PATH = "data/raw/stocks.csv"
-OUTPUT_PATH = "data/processed/stocks_clean.csv"
+OUTPUT_PATH = "data/processed/stocks_processed.csv"
 
 
 def validate_raw_data(stocks):
@@ -99,10 +99,6 @@ def transform_data():
 
     print(f"Saved {len(stocks)} rows to {OUTPUT_PATH}")
 
-    print(stocks.head())
-    print(stocks.dtypes)
-    print(stocks["Ticker"].value_counts())
-    print(stocks[["Ticker", "Date", "Close", "daily_return", "ma_7", "ma_30"]].head(20))
 
 if __name__ == "__main__":
     transform_data()
