@@ -27,7 +27,7 @@ def load_to_postgres():
     df = pd.read_csv(INPUT_PATH)
 
     # Convert Date from CSV string to Python date so PostgreSQL stores it as DATE.
-    df["Date"] = pd.to_datetime(df["Date"]).dt.date
+    df["date"] = pd.to_datetime(df["date"]).dt.date
 
     # Replace table during development so reruns produce a clean load.
     df.to_sql(

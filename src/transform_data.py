@@ -95,6 +95,8 @@ def transform_data():
         ]
     ]
 
+    stocks.columns = stocks.columns.str.lower()
+
     stocks.to_csv(OUTPUT_PATH, index=False)
 
     print(f"Saved {len(stocks)} rows to {OUTPUT_PATH}")
