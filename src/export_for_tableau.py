@@ -5,12 +5,10 @@ from sqlalchemy import create_engine
 from config import get_database_url
 
 
-OUTPUT_PATH = "data/tableau/stock_metrics.csv"
+OUTPUT_PATH = "data/processed/stock_metrics.csv"
 
 
 def export_stock_metrics() -> None:
-    os.makedirs("data/tableau", exist_ok=True)
-
     engine = create_engine(get_database_url())
 
     query = """
