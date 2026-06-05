@@ -1,24 +1,11 @@
-import os
-
 import pandas as pd
-from dotenv import load_dotenv
 from sqlalchemy import create_engine
+
+from config import get_database_url
 
 
 INPUT_PATH = "data/processed/stocks_processed.csv"
 TABLE_NAME = "stock_prices"
-
-
-def get_database_url():
-    load_dotenv()
-
-    user = os.getenv("DB_USER")
-    password = os.getenv("DB_PASSWORD")
-    host = os.getenv("DB_HOST")
-    port = os.getenv("DB_PORT")
-    database = os.getenv("DB_NAME")
-
-    return f"postgresql+psycopg2://{user}:{password}@{host}:{port}/{database}"
 
 
 def load_to_postgres():
