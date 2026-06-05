@@ -11,4 +11,9 @@ End-to-end data pipeline that:
 
 ## Dashboard
 
-![Dashboard](dashboard.png)
+![Dashboard](images/dashboard.png)
+
+## Live Dashboard
+
+view the dashboard here:
+[text](https://public.tableau.com/app/profile/joey.soliman/viz/TechStockAnalyticsDashboard/Dashboard1?publish=yes)
